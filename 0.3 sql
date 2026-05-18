@@ -1,0 +1,99 @@
+
+#	Topic	Timestamp	Duration
+1	SELECT	46:11 – 47:22	1 min
+2	WHERE + AND/OR	01:15:10 – 01:21:19	6 min
+3	LIKE (Operators section)	01:21:19 – 01:25:21	4 min
+4	ORDER BY	01:26:48 – 01:29:12	2.5 min
+5	LIMIT	01:25:21 – 01:26:48	1.5 min
+6	COUNT + SUM (Aggregate Functions)	01:29:12 – 01:32:33	3.5 min
+7	GROUP BY	01:32:33 – 01:37:51	5 min
+8	DISTINCT	(in SELECT section 01:13:04 area)	1 min
+9	IS NULL / IS NOT NULL	(in WHERE section 01:15:10 area)	1 min
+10	INNER JOIN	02:24:00 – 02:40:00 (approx)	16 min
+11	LEFT JOIN	02:40:00 – 02:51:23	11 min
+12	Subquery	02:53:54 – 03:11:26	17.5 min
+13	UPDATE	01:50:31 – 01:56:40	6 min
+14	INSERT	47:22 – 51:19	4 min
+15	DELETE	01:56:40 – 01:58:41	2 min
+📋 Total Watch Time
+Type	Time
+Total	~82 minutes
+Per day (5 days)	~16 minutes
+
+
+
+
+
+
+📅 5-Day Watch Schedule
+Day	Topics	Timestamps	Time
+Day 1	SELECT → WHERE → AND/OR → LIKE	46:11 → 01:25:21	~11 min
+Day 2	ORDER BY → LIMIT → COUNT/SUM → GROUP BY → DISTINCT → IS NULL	01:25:21 → 01:37:51	~15 min
+Day 3	INNER JOIN → LEFT JOIN	02:24:00 → 02:51:23	~27 min
+Day 4	Subquery	02:53:54 → 03:11:26	~18 min
+Day 5	UPDATE → INSERT → DELETE	47:22 → 51:19 + 01:50:31 → 01:58:41	~11 min
+❌ Skip These Completely
+
+
+
+Timestamp	Topic	Reason
+00:00 – 46:10	Intro, database theory, installation, creating tables	Not needed for queries
+51:19 – 56:25	Practice Questions	Do your own practice
+56:25 – 01:13:04	Keys, Constraints	Theory — skip
+01:37:51 – 01:43:35	Practice Questions	Skip
+01:43:35 – 01:47:18	HAVING Clause	Rarely used in support
+01:47:18 – 01:50:31	General Order	Already know
+01:58:41 – 02:12:30	Foreign Keys, Cascading	DBA work
+02:12:30 – 02:20:33	ALTER, CHANGE, MODIFY	Schema changes — not support
+02:20:33 – 02:24:00	TRUNCATE	Too dangerous for prod
+02:51:23 – 02:53:54	UNION	Rare
+03:11:26+	Views	Not needed
+
+
+🔥 Quick Reference Card
+sql
+-- 1. SELECT
+SELECT * FROM orders;
+
+-- 2. WHERE + AND/OR + LIKE
+SELECT * FROM orders WHERE status = 'FAILED' AND created_at > '2025-01-01';
+SELECT * FROM users WHERE name LIKE '%john%';
+
+-- 3. ORDER BY + LIMIT
+SELECT * FROM logs ORDER BY created_at DESC LIMIT 10;
+
+-- 4. COUNT + SUM
+SELECT COUNT(*) FROM orders;
+SELECT SUM(amount) FROM payments;
+
+-- 5. GROUP BY
+SELECT status, COUNT(*) FROM orders GROUP BY status;
+
+-- 6. DISTINCT
+SELECT DISTINCT user_id FROM orders;
+
+-- 7. IS NULL / IS NOT NULL
+SELECT * FROM users WHERE email IS NULL;
+
+-- 8. INNER JOIN + LEFT JOIN
+SELECT o.id, u.name FROM orders o INNER JOIN users u ON o.user_id = u.id;
+
+-- 9. Subquery
+SELECT * FROM orders WHERE user_id IN (SELECT id FROM users WHERE is_active = 0);
+
+-- 10. UPDATE + INSERT
+UPDATE orders SET status = 'RESOLVED' WHERE id = 123;
+INSERT INTO logs (message, created_at) VALUES ('Error occurred', NOW());
+
+-- 11. DELETE (careful!)
+DELETE FROM temp_data WHERE created_at < '2025-01-01';
+✅ Summary
+Watch	Skip
+46:11 → 47:22	00:00 → 46:10
+01:15:10 → 01:37:51	51:19 → 01:13:04
+01:50:31 → 01:58:41	01:37:51 → 01:50:31
+02:24:00 → 02:51:23	01:58:41 → 02:24:00
+02:53:54 → 03:11:26	02:51:23 → 02:53:54
+03:11:26+
+Start at 46:11 (SELECT Command) — ignore everything before that.
+
