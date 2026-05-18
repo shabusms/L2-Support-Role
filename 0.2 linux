@@ -1,0 +1,24 @@
+✅ Topics to Learn — With Exact Timestamps
+Order	Topic	Video #	Timestamp	Duration
+1	Basic commands (ls, cd, cat, cp, mv, rm)	#8	0:00 – 20:00	20 min
+2	grep (search logs)	#14	Entire video (22:53)	23 min
+3	tail, head, cat (view files)	#8	20:00 – 35:00	15 min
+4	find (locate files)	#16	Entire video (22:56)	23 min
+5	Pipe (	) and redirects (> , >>)	#13 + #19	#13 (19:26) + #19 (14:14)	34 min
+6	ps, kill, top (processes)	#30, #31, #33	#30 (11:22), #31 (8:59), #33 (12:35)	33 min
+7	systemctl (services)	#32	12:16	12 min
+8	crontab (scheduling)	#35	18:58	19 min
+9	awk (parse logs)	#42	First 30 min only	30 min
+10	sed (replace text)	#43	First 20 min only	20 min
+11	Shell script basics (variables, if, for, while)	#41	0:00 – 1:00:00	60 min
+📋 Your 1-Week Watch Schedule
+Day	Videos	Total Time
+Day 1	#8 (first 20 min) + #14 (grep)	43 min
+Day 2	#8 (20-35 min) + #16 (find) + #13 (pipe)	58 min
+Day 3	#19 (redirects) + #30 + #31 (ps, kill)	34 min
+Day 4	#33 (top) + #32 (systemctl) + #35 (cron)	44 min
+Day 5	#42 (awk first 30 min) + #43 (sed first 20 min)	50 min
+Day 6	#41 (shell script — first 60 min)	60 min
+Day 7	Practice all commands	—
+Total watch time: ~4.5 hours (not 86 videos)
+
