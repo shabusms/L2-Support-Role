@@ -1,0 +1,274 @@
+# L2 Operations / Production Support Learning Roadmap
+
+---
+
+# 1. SQL — Priority 1 (Do First)
+
+## Topics to Learn
+
+- SELECT — fetch data from a table
+- WHERE, AND, OR — filter rows
+- INNER JOIN, LEFT JOIN — combine 2 tables
+- GROUP BY + COUNT + SUM — totals and counts
+- ORDER BY + LIMIT — sort and paginate
+- IS NULL / IS NOT NULL — find missing data
+- Subquery basics — query inside a query
+- UPDATE + INSERT — fix data carefully
+- DISTINCT — remove duplicates
+- LIKE — search text patterns
+
+## Practice Resources
+
+- freeCodeCamp SQL Full Course
+- SQLZoo Practice
+
+---
+
+# 2. Linux + Bash — Priority 1 (Do First)
+
+## Topics to Learn
+
+- ls, cd, pwd, mkdir, rm — navigation basics
+- cat, less, head, tail — read files
+- grep — search inside log files
+- grep -i, grep -r, grep -n — advanced grep
+- tail -f — watch live logs
+- find — locate files on server
+- chmod, chown — file permissions
+- ps, top, kill — check running processes
+- df, du — disk space check
+- ssh — connect to remote server
+- pipe | and redirect > — combine commands
+- awk, sed — parse log lines
+- cron — schedule tasks
+- write a basic .sh script
+
+## Learning Resources
+
+- Linux for Beginners – freeCodeCamp
+- Bash Scripting Full Course
+
+---
+
+# 3. ITSM — Jira / ServiceNow / BMC Remedy — Priority 1
+
+## Topics to Learn
+
+### Incident Lifecycle
+- Open
+- Assign
+- Work
+- Resolve
+- Close
+
+### Priority Levels
+- P1 — Critical
+- P2 — High
+- P3 — Medium
+- P4 — Low
+
+### SLA
+- What it is
+- Breach alerts
+- Response vs resolution time
+
+### Escalation Process
+- When to escalate
+- How to escalate to L2/L3
+
+### Change Management
+- Raise
+- Approve
+- Implement
+- Close
+
+### Problem Management
+- Link incidents
+- Find root cause
+
+### Additional Topics
+- RCA document writing
+- Knowledge base article creation
+
+### Jira
+- Create ticket
+- Update status
+- Add comments
+
+### ServiceNow
+- Navigate UI
+- Search tickets
+- Update records
+
+## Learning Resources
+
+- ITIL Foundation Explained
+- ServiceNow Beginner Tutorial
+- BMC Remedy Tutorials
+
+---
+
+# 4. Postman + API Testing — Priority 1
+
+## Topics to Learn
+
+### REST API Basics
+- Request and response concept
+
+### HTTP Methods
+- GET
+- POST
+- PUT
+- DELETE
+
+### HTTP Status Codes
+- 200 OK
+- 400 Bad Request
+- 401 Unauthorized
+- 404 Not Found
+- 500 Internal Server Error
+
+### Headers
+- Content-Type
+- Authorization
+- Bearer Token
+
+### Additional Topics
+- Request body — send JSON data
+- Read JSON response
+- Collections
+- Environment variables
+- Reproduce issues using API calls
+
+## Learning Resources
+
+- Postman Beginner Full Course
+- Postman Official Learning Center
+
+---
+
+# 5. Splunk / ELK Stack — Priority 2
+
+## Topics to Learn
+
+### Log Levels
+- INFO
+- WARN
+- ERROR
+- FATAL
+
+### Additional Topics
+- Read stack traces
+- Search by time range
+- Search by keyword
+- Search by transaction ID
+
+### SPL Basics in Splunk
+- search
+- where
+- stats
+
+### Kibana
+- Index patterns
+- Discover tab
+- Search bar
+
+### Monitoring
+- Create simple dashboards
+- Configure alerts
+
+## Learning Resources
+
+- Splunk Tutorial for Beginners
+- ELK Stack Beginner Tutorials
+- Splunk Free Training
+
+---
+
+# 6. Docker — Priority 2
+
+## Topics to Learn
+
+- What is a container
+- docker ps
+- docker logs <container>
+- docker restart <container>
+- docker exec -it
+- docker inspect
+- docker stop
+- docker start
+- docker-compose up/down
+- Read container health status
+
+## Learning Resources
+
+- Docker Tutorial for Beginners
+
+---
+
+# 7. Python Scripting — Priority 2
+
+## Topics to Learn
+
+### Basics
+- Variables
+- Strings
+- Numbers
+- if/else
+- for loops
+- while loops
+
+### Functions
+- def
+- return
+
+### File Handling
+- open()
+- read()
+- write()
+
+### Exception Handling
+- try/except
+
+### Libraries
+- requests
+- json
+- os
+
+### Practice
+- Simple log parser script
+
+## Learning Resources
+
+- Programming with Mosh – Python Full Course
+- Automate the Boring Stuff
+
+---
+
+# 8. Salesforce CRM Basics — Priority 2
+
+## Topics to Learn
+
+### Objects
+- Account
+- Contact
+- Case
+- Lead
+- Opportunity
+
+### Cases
+- Create
+- Update
+- Escalate
+- Close
+
+### Additional Topics
+- Views and filters
+- Reports
+- Dashboards
+- User management concepts
+- Workflows
+
+### SOQL Basics
+```sql
+SELECT Name FROM Account WHERE Industry='Banking';
